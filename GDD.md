@@ -6,7 +6,7 @@
 
 ### Gameplay Mechanics
 
->The game uses simple physics. The game is single player. The Stick can tilt left or right until it falls off the hand holding it. The Stick should not be able to be balanced infinitely. The game contains a Stick and a hand holding it. Score will be tracked by how long the Stick is balanced before it falls. Later one may be able to share their score.
+>The game uses simple physics. The game is single player. The Stick can tilt left or right until it falls off the hand holding it. The Stick should not be able to be balanced infinitely. The game contains a Stick and a hand holding it. Score will be tracked by how long the Stick is balanced before it falls. Later one may be able to share their score. Also there will be stones flying at the pencil that you will have to destroy.
 
 **Core Loop:**
 
@@ -45,6 +45,7 @@
 * Implement tapping that tilts Stick left or right
 * Restart button/ Restarts automatically and there is an animation that shows it’s starting again when one taps
 * Implement the scoring system
+* Implement Stone projectiles
 	
 ### Week 3 (7/20 - 7/24/2015)
 * Polish
