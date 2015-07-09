@@ -8,7 +8,7 @@
 
 >The game uses simple physics. The game is single player. The pencil can tilt left or right until it falls off the hand holding it. The pencil should not be able to be balanced infinitely. The game contains a pencil and a hand holding it. Score will be tracked by how long the pencil is balanced before it falls. Later one may be able to share their score.
 
-Core Loop:
+**Core Loop:**
 
 	Start Game -> balance Pencil -> pencil falls -> play again
 
