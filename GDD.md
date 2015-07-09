@@ -22,8 +22,8 @@
 
 ### Controls/Input
 * tapping based controls
- * Tap Left side to add right tilt to pencil 
- * Tap Right side to add left tilt to pencil
+ * Tap Left side to add right tilt to Stick 
+ * Tap Right side to add left tilt to Stick
 
 ### Classes/CCBs
 * Scenes
@@ -31,18 +31,18 @@
 * Nodes/Sprites
  * Stick
  * Animations?
-  * Blowing animation to tilt pencil
-  * Engraving High Score on pencil
+  * Blowing animation to tilt Stick
+  * Engraving High Score on Stick
 
 ## MVP Milestones
 ### Week 1 (7/6 - 7/10/2015)
-* Implement a Pencil that is affected by physics
- * A Hand that the pencil balances on
- * Stick should automatically start to lean/fall because it’s impossible to balance a pencil forever
+* Implement a Stick that is affected by physics
+ * A Hand that the Stick balances on
+ * Stick should automatically start to lean/fall because it’s impossible to balance a Stick forever
  * Stick tilt should accelerate as it falls more
 
 ### Week 2 (7/13 - 7/17/2015) - finishing a playable build
-* Implement tapping that tilts pencil left or right
+* Implement tapping that tilts Stick left or right
 * Restart button/ Restarts automatically and there is an animation that shows it’s starting again when one taps
 * Implement the scoring system
 	
@@ -56,7 +56,7 @@
 * Refine Sprites and Animations
 * Refine Game if not fun
  * add stuff to make it more challenging
-  * objects that fly to knock pencil unless you tap them
+  * objects that fly to knock Stick unless you tap them
   * hand may shake
  * or make it easier
 * Sharing Score
