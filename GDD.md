@@ -1,5 +1,5 @@
 ## Game Design
-**Stik Balance**
+**StiK Balance**
 
 ### Objective
 >Balance a pencil for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
