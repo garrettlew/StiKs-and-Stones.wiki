@@ -17,7 +17,6 @@ Core Loop:
 >Only one Game Play Scene. There will be a simple easy color background, an open upward facing hand and a 2B yellow school pencil balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
 
 ## Technical
-
 ### Scenes
 * Game Play
 
@@ -36,7 +35,6 @@ Core Loop:
   * Engraving High Score on pencil
 
 ## MVP Milestones
-
 ### Week 1 (7/6 - 7/10/2015)
 * Implement a Pencil that is affected by physics
  * A Hand that the pencil balances on
