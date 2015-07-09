@@ -2,11 +2,11 @@
 **Stik Balance**
 
 ### Objective
-Balance a pencil for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
+>Balance a pencil for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
 
 ### Gameplay Mechanics
 
-The game uses simple physics. The game is single player. The pencil can tilt left or right until it falls off the hand holding it. The pencil should not be able to be balanced infinitely. The game contains a pencil and a hand holding it. Score will be tracked by how long the pencil is balanced before it falls. Later one may be able to share their score.
+>The game uses simple physics. The game is single player. The pencil can tilt left or right until it falls off the hand holding it. The pencil should not be able to be balanced infinitely. The game contains a pencil and a hand holding it. Score will be tracked by how long the pencil is balanced before it falls. Later one may be able to share their score.
 
 Core Loop:
 
@@ -14,7 +14,7 @@ Core Loop:
 
 ### Level Design
 
-Only one Game Play Scene. There will be a simple easy color background, an open upward facing hand and a 2B yellow school pencil balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
+>Only one Game Play Scene. There will be a simple easy color background, an open upward facing hand and a 2B yellow school pencil balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
 
 ## Technical
 
