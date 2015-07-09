@@ -2,7 +2,7 @@
 **StiK Balance**
 
 ### Objective
->Balance a pencil for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
+>Balance a stick for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
 
 ### Gameplay Mechanics
 
@@ -10,11 +10,11 @@
 
 **Core Loop:**
 
-	Start Game -> balance Pencil -> pencil falls -> play again
+	Start Game -> balance Stick -> Stick falls -> play again
 
 ### Level Design
 
->Only one Game Play Scene. There will be a simple easy color background, an open upward facing hand and a 2B yellow school pencil balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
+>Only one Game Play Scene. There will be a simple easy color background, an open upward facing hand and a Stick balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
 
 ## Technical
 ### Scenes
@@ -29,7 +29,7 @@
 * Scenes
  * Game Play
 * Nodes/Sprites
- * Pencil
+ * Stick
  * Animations?
   * Blowing animation to tilt pencil
   * Engraving High Score on pencil
@@ -38,8 +38,8 @@
 ### Week 1 (7/6 - 7/10/2015)
 * Implement a Pencil that is affected by physics
  * A Hand that the pencil balances on
- * Pencil should automatically start to lean/fall because it’s impossible to balance a pencil forever
- * pencil tilt should accelerate as it falls more
+ * Stick should automatically start to lean/fall because it’s impossible to balance a pencil forever
+ * Stick tilt should accelerate as it falls more
 
 ### Week 2 (7/13 - 7/17/2015) - finishing a playable build
 * Implement tapping that tilts pencil left or right
