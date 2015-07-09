@@ -38,7 +38,7 @@ Core Loop:
 ### Week 1 (7/6 - 7/10/2015)
 * Implement a Pencil that is affected by physics
  * A Hand that the pencil balances on
- * Pencil should automatically start to lean/fall because it’s impossible to balance a pencil for every
+ * Pencil should automatically start to lean/fall because it’s impossible to balance a pencil forever
  * pencil tilt should accelerate as it falls more
 
 ### Week 2 (7/13 - 7/17/2015) - finishing a playable build
