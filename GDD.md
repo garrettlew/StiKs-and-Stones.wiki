@@ -40,9 +40,9 @@
  * A Hand that the Stick balances on
  * Stick should automatically start to lean/fall because it’s impossible to balance a Stick forever
  * Stick tilt should accelerate as it falls more
+ * Implement tapping that tilts Stick left or right
 
 ### Week 2 (7/20 - 7/24/2015) - finishing core gameplay
-* Implement tapping that tilts Stick left or right
 * Restart button/ Restarts automatically and there is an animation that shows it’s starting again when one taps
 * Implement the scoring system
 * Implement Stone projectiles
