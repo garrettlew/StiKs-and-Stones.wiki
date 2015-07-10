@@ -35,25 +35,25 @@
   * Engraving High Score on Stick
 
 ## MVP Milestones
-### Week 1 (7/6 - 7/10/2015)
+### Week 1 (7/13 - 7/17/2015)
 * Implement a Stick that is affected by physics
  * A Hand that the Stick balances on
  * Stick should automatically start to lean/fall because it’s impossible to balance a Stick forever
  * Stick tilt should accelerate as it falls more
 
-### Week 2 (7/13 - 7/17/2015) - finishing a playable build
+### Week 2 (7/20 - 7/24/2015) - finishing a playable build
 * Implement tapping that tilts Stick left or right
 * Restart button/ Restarts automatically and there is an animation that shows it’s starting again when one taps
 * Implement the scoring system
 * Implement Stone projectiles
 	
-### Week 3 (7/20 - 7/24/2015)
+### Week 3 (7/27 - 7/31/2015)
 * Polish
  * Get sprites and Animations
 * Play Test and Save User Data
  * Refine Game so not to easy/boring but also not to hard/frustrating
 
-### Week 4 (7/27 - 7/31/2015) - finishing core gameplay
+### Week 4 (8/3 - 8/7/2015) - finishing core gameplay
 * Refine Sprites and Animations
 * Refine Game if not fun
  * add stuff to make it more challenging
@@ -62,10 +62,8 @@
  * or make it easier
 * Sharing Score
 
-### Week 5 (8/3 - 8/7/2015)- finishing the polish
+### Week 5 (8/10 - 8/14/2015)- finishing the polish
 * Refine
 * Ship
-
-### Week 6 (8/10 - 8/14/2015)
 * Analyze Reviews and Feedback
 * Refine based on feedback
