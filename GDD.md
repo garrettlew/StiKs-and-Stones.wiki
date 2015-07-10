@@ -41,7 +41,7 @@
  * Stick should automatically start to lean/fall because it’s impossible to balance a Stick forever
  * Stick tilt should accelerate as it falls more
 
-### Week 2 (7/20 - 7/24/2015) - finishing a playable build
+### Week 2 (7/20 - 7/24/2015) - finishing core gameplay
 * Implement tapping that tilts Stick left or right
 * Restart button/ Restarts automatically and there is an animation that shows it’s starting again when one taps
 * Implement the scoring system
@@ -53,7 +53,7 @@
 * Play Test and Save User Data
  * Refine Game so not to easy/boring but also not to hard/frustrating
 
-### Week 4 (8/3 - 8/7/2015) - finishing core gameplay
+### Week 4 (8/3 - 8/7/2015)
 * Refine Sprites and Animations
 * Refine Game if not fun
  * add stuff to make it more challenging
