@@ -53,7 +53,7 @@
 * Play Test and Save User Data
  * Refine Game so not to easy/boring but also not to hard/frustrating
 
-### Week 4 (8/3 - 8/7/2015)
+### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
 * Refine Game if not fun
  * add stuff to make it more challenging
@@ -62,7 +62,7 @@
  * or make it easier
 * Sharing Score
 
-### Week 5 (8/10 - 8/14/2015)- finishing the polish
+### Week 5 (8/10 - 8/14/2015) - Game Launch
 * Refine
 * Ship
 * Analyze Reviews and Feedback
