@@ -49,6 +49,7 @@
 ### Week 2 (7/20 - 7/24/2015) - finishing core gameplay
 * add Title Screen
 * add Tap to start
+
 ### Week 3 (7/27 - 7/31/2015)
 * Polish
  * Get sprites and Animations
