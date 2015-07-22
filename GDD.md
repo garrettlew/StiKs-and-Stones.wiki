@@ -46,7 +46,7 @@
  * Implement Stone projectiles
 	
 
-### Week 2 (7/20 - 7/24/2015) - finishing core gameplay
+### Week 2 (7/19 - 7/24/2015) - finishing core gameplay
 * add Title Screen
 * add Tap to start
 
