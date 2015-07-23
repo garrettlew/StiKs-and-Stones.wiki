@@ -53,6 +53,7 @@
  * Make Animations (Blowing Animation)
 * Refine Game
 * High Score
+* Introduce New Mechanics Slowly For noobs. So make Stones start falling later
 
 ### Week 3 (7/27 - 7/31/2015)
 * Add loading screen
