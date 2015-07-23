@@ -45,16 +45,18 @@
  * Implement the scoring system
  * Implement Stone projectiles
 	
-
 ### Week 2 (7/19 - 7/24/2015) - finishing core gameplay
-* add Title Screen
+* Play Test and Save User Data
 * add Tap to start
+* Polish
+ * Get sprites (stones, pencil, background, font)
+ * Make Animations (Blowing Animation)
+* Refine Game
+* High Score
 
 ### Week 3 (7/27 - 7/31/2015)
-* Polish
- * Get sprites and Animations
-* Play Test and Save User Data
- * Refine Game so not to easy/boring but also not to hard/frustrating
+* Add loading screen
+* Problem where pencil stays still
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
