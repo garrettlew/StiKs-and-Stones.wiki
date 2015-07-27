@@ -52,20 +52,23 @@
  * Get sprites (stones, pencil, background, font)
  * Make Animations (Blowing Animation)
 * Refine Game
-* High Score
 * Introduce New Mechanics Slowly For noobs. So make Stones start falling later
 
 ### Week 3 (7/27 - 7/31/2015)
 * Add loading screen
 * Problem where pencil stays still
+* High Score
+ * High Score Animation
+* Refine
+ * Sprites and Animations
+* Force Formula
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
-* Refine Game if not fun
- * add stuff to make it more challenging
-  * objects that fly to knock Stick unless you tap them
-  * hand may shake
- * or make it easier
+* Different types of StiKs
+* Refine Game
+ * objects that fly to knock Stick unless you tap them
+ * hand may shake
 * Sharing Score
 
 ### Week 5 (8/10 - 8/14/2015) - Game Launch
