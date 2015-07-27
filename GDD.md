@@ -69,7 +69,7 @@
 * Refine Game
  * objects that fly to knock Stick unless you tap them
  * hand may shake
-* Sharing Score
+* Sharing Score / Game Center
 
 ### Week 5 (8/10 - 8/14/2015) - Game Launch
 * Refine
